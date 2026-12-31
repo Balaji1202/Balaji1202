@@ -1,26 +1,26 @@
 # Hi, I'm Balaji 👋
 
-Engineer at **Atomicwork**, previously at **Zoho**. I work mostly on the frontend with TypeScript, React, Next.js and Vue, and I care about accessibility, performance and turning business requirements into products people enjoy using.
+Senior Founding Frontend Engineer at **Atomicwork**, where I head the frontend for the AI vertical: the conversational experience where employees and IT teams get work done with AI Coworkers, and the control plane where IT gives each Coworker its role, skills and permissions and keeps full visibility into what it does. Before that, four years at **Zoho** on a low-code platform used by millions.
 
-Outside work I read, learn new languages, speak on stage and write.
+Frontend is still my strength. I'm learning my way toward full-stack applied AI, in public.
 
-## What I'm building
+## Learning in public
 
-Free, open-source guides for engineers:
+Free, open-source guides I write as I learn:
 
 | Guide | What it covers |
 |---|---|
-| [java.info](https://balaji1202.github.io/java.info/) | Java for complete beginners, from the first line of code to a production Spring Boot backend |
-| [systemsengineering.info](https://balaji1202.github.io/systemsengineering.info/) | Backend and systems engineering: servers, databases, distributed systems and system design |
 | [aiengineering.info](https://balaji1202.github.io/aiengineering.info/) | Building, evaluating, securing and running LLM features and agents in production |
 | [productengineering.info](https://balaji1202.github.io/productengineering.info/) | From a business problem to an AI-powered capability you own and measure |
 | [codingwithagents.info](https://balaji1202.github.io/codingwithagents.info/) | Working with AI coding agents: learning with them, giving them work and checking it |
+| [systemsengineering.info](https://balaji1202.github.io/systemsengineering.info/) | Backend and systems engineering: servers, databases, distributed systems and system design |
+| [java.info](https://balaji1202.github.io/java.info/) | Java from a first line of code to a production Spring Boot backend |
 | [career.info](https://balaji1202.github.io/career.info/) | Changing role or level: portfolio, resume, interviews, offers and growing in the job |
 
-Other projects:
+## Projects
 
+- [code-intel](https://github.com/Balaji1202/code-intel): an MCP server that gives AI coding agents persistent memory through semantic vector search
 - [portfolio-vue](https://github.com/Balaji1202/portfolio-vue) and [portfolio-react](https://github.com/Balaji1202/portfolio-react): my old portfolio rebuilt in Vue 3 and React from one config, to compare the two (live at [balajisv-vue](https://balajisv-vue.netlify.app) and [balajisv-react](https://balajisv-react.netlify.app))
-- [code-intel](https://github.com/Balaji1202/code-intel)
 - [audio-to-text](https://github.com/Balaji1202/audio-to-text): an audio-to-text processor with post-processing
 
 ## Stack
@@ -36,14 +36,14 @@ Other projects:
 
 ## Experience
 
-- **Atomicwork**, Software Engineer II (2023 to now): frontend across the whole product, shipping fast in a startup.
-- **Zoho**, Member Technical Staff, frontend (2020 to 2023): multiple products, working with stakeholders to turn requirements into intuitive applications.
-- **Zoho**, Project Trainee, frontend (2019 to 2020).
+- **Atomicwork**, Senior Founding Frontend Engineer (May 2023 to now): one of the founding engineers. Agent builder, MCP integrations, streaming chat with generative UI, and real-time voice agents.
+- **Zoho**, Member of Technical Staff (May 2019 to May 2023): summer intern, then project trainee, then MTS. Frontend for a low-code platform used by millions.
 
-B.E. Computer Science, Anna University (2020).
+B.E. Computer Science, Kongu Engineering College (2016 to 2020).
 
 ## Find me
 
 - Website: [balajisv.vercel.app](https://balajisv.vercel.app)
-- Blog: [balajisv.vercel.app/blog](https://balajisv.vercel.app/blog)
+- Writing: [balajisv.vercel.app/blog](https://balajisv.vercel.app/blog)
+- Newsletter: [balajisv.substack.com](https://balajisv.substack.com)
 - Links: [balajisv.bio.link](https://balajisv.bio.link)
