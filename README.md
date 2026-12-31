@@ -19,7 +19,7 @@ Free, open-source guides for engineers:
 
 Other projects:
 
-- [balaji-vue-portfolio](https://github.com/Balaji1202/balaji-vue-portfolio) and [balaji-react-portfolio](https://github.com/Balaji1202/balaji-react-portfolio): my portfolio in Vue 3 and React, built from one config, with a performance comparison
+- [portfolio-vue](https://github.com/Balaji1202/portfolio-vue) and [portfolio-react](https://github.com/Balaji1202/portfolio-react): my old portfolio rebuilt in Vue 3 and React from one config, to compare the two (live at [balajisv-vue](https://balajisv-vue.netlify.app) and [balajisv-react](https://balajisv-react.netlify.app))
 - [code-intel](https://github.com/Balaji1202/code-intel)
 - [audio-to-text](https://github.com/Balaji1202/audio-to-text): an audio-to-text processor with post-processing
 
@@ -44,6 +44,6 @@ B.E. Computer Science, Anna University (2020).
 
 ## Find me
 
-- Portfolio: [balajisv.netlify.app](https://balajisv.netlify.app)
+- Website: [balajisv.vercel.app](https://balajisv.vercel.app)
 - Blog: [balajisv.vercel.app/blog](https://balajisv.vercel.app/blog)
 - Links: [balajisv.bio.link](https://balajisv.bio.link)
