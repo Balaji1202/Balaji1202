@@ -1,126 +1,48 @@
-# Balaji SV - Software Developer, Front end engineer
+# Hi, I'm Balaji 👋
 
-# Hi there 👋
+Engineer at **Atomicwork**, previously at **Zoho**. I work mostly on the frontend with TypeScript, React, Next.js and Vue, and I care about accessibility, performance and turning business requirements into products people enjoy using.
 
-I'm Balaji, an engineer at Atomicwork, previously at Zoho. I have a strong skillset in Frontend primarly in Typescript, React, Next, Vue, and I am familiar with testing, and web developer tools. I am passionate about designing and building applications considering various factors of accessiblity, performance, optimization and have expertise in collaborating with various stakeholders to understand the business requirements and convert them into effective applications.
+Outside work I read, learn new languages, speak on stage and write.
 
-In addition to my technical skills, I am an occasional reader, enjoy learning new languages, speaking on stages, and writing blogs.
+## What I'm building
 
-</br>
+Free, open-source guides for engineers:
 
-## My Interests
+| Guide | What it covers |
+|---|---|
+| [java.info](https://balaji1202.github.io/java.info/) | Java for complete beginners, from the first line of code to a production Spring Boot backend |
+| [systemsengineering.info](https://balaji1202.github.io/systemsengineering.info/) | Backend and systems engineering: servers, databases, distributed systems and system design |
+| [aiengineering.info](https://balaji1202.github.io/aiengineering.info/) | Building, evaluating, securing and running LLM features and agents in production |
+| [productengineering.info](https://balaji1202.github.io/productengineering.info/) | From a business problem to an AI-powered capability you own and measure |
+| [codingwithagents.info](https://balaji1202.github.io/codingwithagents.info/) | Working with AI coding agents: learning with them, giving them work and checking it |
+| [career.info](https://balaji1202.github.io/career.info/) | Changing role or level: portfolio, resume, interviews, offers and growing in the job |
 
-- 🚀 Frontend Development
-- 🔐 Auth
-- 🗄️ API & Backend development
-- 📖 Reading Books
-- 🌐 Learning New Languages
-- 🎤 Speaking on Stages
-- 📝 Writing Blogs
-- 🎨 Designing Applications
+Other projects:
 
-</br>
+- [balaji-vue-portfolio](https://github.com/Balaji1202/balaji-vue-portfolio) and [balaji-react-portfolio](https://github.com/Balaji1202/balaji-react-portfolio): my portfolio in Vue 3 and React, built from one config, with a performance comparison
+- [code-intel](https://github.com/Balaji1202/code-intel)
+- [audio-to-text](https://github.com/Balaji1202/audio-to-text): an audio-to-text processor with post-processing
 
-## Frontend development
+## Stack
 
-<p style="display: flex; align-items: center;">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img
-      src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="javascript" width="40"
-      height="40" /> </a>
-  <span style="padding-left: 10px"> I have extensive experience working with Javascript, including libraries like
-    Vue.js, React, and Typescript.</span>
-</p>
-
-<p style="display: flex; align-items: center;">
-  <a href="https://vuejs.org/" target="_blank"> <img
-      src="https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg" alt="vuejs" width="40" height="40" />
-  </a>
-  <span style="padding-left: 10px">
-    I am proficient in building Vue.js applications, including components, routing, state management, and more.
-  </span>
-</p>
-
-<p style="display: flex; align-items: center;">
-  <a href="https://www.typescriptlang.org/" target="_blank"> <img
-      src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="typescript" width="40"
-      height="40" /> </a>
-  <span style="padding-left: 10px">
-    Building scalable and maintainable web applications with TypeScript.
-  </span>
-</p>
-
-<p style="display: flex; align-items: center;">
-  <a href="https://reactjs.org/" target="_blank"> <img
-      src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="react" width="40" height="40" />
-  </a>
-  <span style="padding-left: 10px">
-    Basic familiarity working with React, including building components, managing state.
-  </span>
-</p>
-
-<p style="display: flex; align-items: center;">
-  <a href="https://nodejs.org/" target="_blank"> <img
-      src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" alt="node" width="40" height="40" />
-  </a>
-  <span style="padding-left: 10px">
-    Familiarity with NodeJs building low level application servers.
-  </span>
-</p>
-
-<p style="display: flex; align-items: center;">
-  <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-      alt="git" width="40" height="40" /> </a>
-  <span style="padding-left: 10px">
-    Skilled in using Git tools to manage code changes, collaborate with team members, and ensure code quality.
-  </span>
-</p>
-
-<p style="display: flex; align-items: center;">
-  <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg"
-      alt="jest" width="40" height="40" /> </a>
-  <span style="padding-left: 10px">
-    I have experience in writing unit tests, integration tests, and end-to-end tests for frontend applications.
-  </span>
-</p>
-
-<p style="display: flex; align-items: center;">
-  <a href="https://webpack.js.org/" target="_blank"> <img
-      src="https://www.vectorlogo.zone/logos/js_webpack/js_webpack-icon.svg" alt="Webpack" width="40" height="40" />
-  </a>
-  <span style="padding-left: 10px">
-    Web developer tools - I am familiar with various tools used in frontend development, including Webpack, Gulp, Grunt,
-    Babel, ESLint, and more.
-  </span>
-</p>
-
-</br>
-
-## Writing and Speaking
-
-In addition to development and design skills, I am also experienced in writing and speaking on technical topics.
-
- - Public Speaking, Technical Writing - I have experience writing and delivering technical documentation, tutorials, and blog posts on frontend development.
-
-</br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-35495E?logo=vuedotjs&logoColor=4FC08D)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 
 ## Experience
- - Atomicwork - Software Engineer II (2023 - Currrent)
-   Working as a Frontend engineer across entire product, focusing on delivering fast paced development in a startup.
- - Zoho - Member Technical Staff - Frontend engineer (2020 - 2023)
-  Worked as a software developer, where I have been working on multiple projects, primarily focused on frontend development. In this role, I have collaborated with various stakeholders to understand user requirements and deliver functional and intuitive applications.
- - Zoho - Project Trainee - Frontend engineer (2019 - 2020)
 
-</br>
+- **Atomicwork**, Software Engineer II (2023 to now): frontend across the whole product, shipping fast in a startup.
+- **Zoho**, Member Technical Staff, frontend (2020 to 2023): multiple products, working with stakeholders to turn requirements into intuitive applications.
+- **Zoho**, Project Trainee, frontend (2019 to 2020).
 
-## Education
- - I have a Bachelor of Engineering in Computer Science, earned from Anna University in 2020.
+B.E. Computer Science, Anna University (2020).
 
-</br>
+## Find me
 
-## Portfolio
- - Check out my portfolio at https://balajisv.netlify.app to see some of the projects I've worked on.
-
-</br>
-
-## Contact
- - Feel free to reach out to me at my bio link - https://balajisv.bio.link - to learn more about my work or discuss potential collaboration opportunities. Let's connect! 😊
+- Portfolio: [balajisv.netlify.app](https://balajisv.netlify.app)
+- Links: [balajisv.bio.link](https://balajisv.bio.link)
