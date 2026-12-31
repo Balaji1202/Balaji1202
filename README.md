@@ -45,4 +45,5 @@ B.E. Computer Science, Anna University (2020).
 ## Find me
 
 - Portfolio: [balajisv.netlify.app](https://balajisv.netlify.app)
+- Blog: [balajisv.vercel.app/blog](https://balajisv.vercel.app/blog)
 - Links: [balajisv.bio.link](https://balajisv.bio.link)
